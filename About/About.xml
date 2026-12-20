@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Ideoligion Planner</name>
+  <author>edubovit</author>
+  <packageId>edubovit.IdeoligionPlanner</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>ludeon.rimworld.ideology</packageId>
+      <displayName>RimWorld - Ideology</displayName>
+      <steamWorkshopUrl>steam://store/1392840</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld</li>
+    <li>ludeon.rimworld.ideology</li>
+  </loadAfter>
+  <description>Design ideoligions in the main menu, save named faction lineups, and apply them before generating a world. Includes optional pools for future factions. Uses standard RimWorld ideoligion files.</description>
+</ModMetaData>

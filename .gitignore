@@ -1,0 +1,25 @@
+# Build outputs and local IDE settings
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.dll
+!/1.7/Assemblies/IdeoligionPlanner.dll
+
+# Local game data, presets, tests and distribution files
+Config/
+Saves/
+Ideos/
+/IdeoligionPlanner/
+*.rws
+*.rid
+*.log
+*.zip
+.env
+.env.*
+Thumbs.db
+.DS_Store
